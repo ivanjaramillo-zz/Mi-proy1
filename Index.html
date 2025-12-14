@@ -1,1 +1,61 @@
-Ejemplo1
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Página Web</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        .contenedor {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="contenedor">
+        <h1>¡Bienvenido a mi Página de Ejemplo!</h1>
+        <p>Este es un párrafo de texto simple. Estamos aprendiendo la estructura básica de HTML, CSS y JavaScript.</p>
+
+        <p id="mensaje-js">Haz clic en el botón de abajo para ver la magia de JavaScript.</p>
+        
+        <button onclick="cambiarMensaje()">Hacer Clic</button>
+        
+        <a href="https://www.google.com" target="_blank">Visitar Google</a>
+    </div>
+
+    <script>
+        // Definición de una función de JavaScript
+        function cambiarMensaje() {
+            // Accede al elemento con el ID "mensaje-js"
+            const elementoMensaje = document.getElementById("mensaje-js");
+            
+            // Cambia el contenido de texto de ese elemento
+            elementoMensaje.textContent = "¡El mensaje ha sido cambiado por JavaScript! ¡Felicidades!";
+            
+            // Opcional: mostrar una alerta
+            alert("¡Clic detectado!");
+        }
+    </script>
+    
+</body>
+</html>
